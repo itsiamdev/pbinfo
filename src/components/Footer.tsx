@@ -38,7 +38,6 @@ function Footer() {
               <Link to="/contribuie" className="hover:text-foreground">
                 Contribuie la proiect
               </Link>
-              
               <Link to="/dezvoltator" className="hover:text-foreground">
                 Contactează dezvoltatorul
               </Link>
