@@ -10,7 +10,7 @@ function Footer() {
               Rezolvări <span className="text-primary">pbinfo</span>
             </span>
             <p className="mt-3 max-w-xs text-sm leading-6 text-muted-foreground">
-              O platformă educațională pentru elevii care vor să înțeleagă mai bine programarea și
+              Un resursă gratuită pentru elevii care vor să găsească soluții mai bune pentru problemele de programare și
               algoritmii.
             </p>
           </div>
