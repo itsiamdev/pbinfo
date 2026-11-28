@@ -185,9 +185,8 @@ function Home() {
             </h2>
             <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
               Rezolvări pbinfo centralizează soluții C++ pentru problemele de pe pbinfo.ro, într-un
-              singur loc ușor de navigat. Fiecare rezolvare vine însoțită de explicații pas cu pas,
-              complexitate de timp și spațiu, exemple de intrare/ieșire și mici quiz-uri de
-              verificare, astfel încât să înțelegi algoritmul, nu doar să copiezi codul.
+              singur loc ușor de navigat. Fiecare problemă vine cu rezolvarea completă în C++, gata
+              de citit și de adaptat, fără conținut suplimentar inutil.
             </p>
           </div>
 
@@ -219,18 +218,18 @@ function Home() {
               {[
                 {
                   icon: BookOpen,
-                  title: "Explicații pas cu pas",
-                  text: "Fiecare soluție este însoțită de o explicație clară a raționamentului, ca să înțelegi ideea din spatele codului.",
+                  title: "Soluții complete",
+                  text: "Fiecare problemă are rezolvarea completă în C++, de la început până la final, fără pași intermediari.",
                 },
                 {
                   icon: Code2,
-                  title: "Cod C++ curat și comentat",
+                  title: "Cod C++ curat",
                   text: "Soluții scrise idiomatic, ușor de citit și de adaptat, organizate pe fișiere .cpp pentru fiecare problemă.",
                 },
                 {
                   icon: Gauge,
-                  title: "Complexitate algebrică",
-                  text: "Afli din start complexitatea de timp și de spațiu, ca să compari rapid eficiența diferitelor abordări.",
+                  title: "Soluții optimizate",
+                  text: "Rezolvari eficiente, scrise clar, pe care le poți rula și adapta rapid pentru propriile nevoi.",
                 },
                 {
                   icon: Layers,
@@ -249,8 +248,8 @@ function Home() {
                 },
                 {
                   icon: Sparkles,
-                  title: "Quiz-uri de verificare",
-                  text: "Îți testezi înțelegerea cu întrebări scurte și exemple, direct pe pagina problemei.",
+                  title: "Doar esențialul",
+                  text: "Te concentrezi pe rezolvare, fără explicații lungi sau conținut care să te distragă de la cod.",
                 },
                 {
                   icon: Zap,
@@ -282,17 +281,17 @@ function Home() {
               {
                 step: "01",
                 title: "Alege o problemă",
-                text: "Caută după ID sau explorează categoriile și clasele pentru a găsi exact ce vrei să înveți.",
+                text: "Caută după ID sau explorează categoriile și clasele pentru a găsi exact rezolvarea de care ai nevoie.",
               },
               {
                 step: "02",
-                title: "Citește și înțelege",
-                text: "Parcurge enunțul, explicația pas cu pas și complexitatea înainte de a privi soluția.",
+                title: "Deschide rezolvarea",
+                text: "Accesezi direct soluția C++ completă a problemei, fără pași intermediari.",
               },
               {
                 step: "03",
-                title: "Implementează și verifică",
-                text: "Ridică soluția în C++, rulează exemplele și răspunde la quiz-ul de verificare.",
+                title: "Rulează și adaptează",
+                text: "Copiezi codul, îl rulezi cu exemplele tale și îl adaptezi pentru propriile nevoi.",
               },
             ].map((item) => (
               <div key={item.step} className="rounded-2xl border border-border bg-background/80 p-6">
@@ -313,8 +312,8 @@ function Home() {
                   Ajută și tu la creșterea proiectului
                 </h3>
                 <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-                  Adaugă rezolvări, corectează explicații sau propune idei. Fiecare contribuție face
-                  platforma mai completă pentru toți elevii.
+                  Adaugă rezolvări noi sau îmbunătățește soluțiile existente. Fiecare contribuție
+                  face platforma mai completă pentru toți elevii.
                 </p>
               </div>
             </div>
