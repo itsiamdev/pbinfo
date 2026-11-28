@@ -100,6 +100,47 @@ function ContribuiePage() {
             </a>
           </div>
         </div>
+
+        <div className="mt-8 rounded-3xl border border-border bg-background/90 p-8 shadow-sm shadow-black/5">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground">
+            Despre acest proiect
+          </h2>
+          <p className="mt-3 text-foreground/90">
+            Rezolvări PbInfo este o platformă gratuită dedicată elevilor și studenților pasionați
+            de informatică, care centralizează soluții C++ pentru problemele de pe <a href="https://pbinfo.ro" target="_blank" rel="noreferrer" className="text-primary hover:underline">pbinfo</a>. Scopul
+            proiectului este de a facilita învățarea prin exemple practice și de a oferi o
+            referință deschisă, ușor de navigat, pentru probleme de algoritmică.
+          </p>
+          <p className="mt-4 text-foreground/90">
+            Toate soluțiile sunt scrise în C++, sunt comentate și include explicări pas cu pas,
+            complexețe de timp și spațiu, precum și exemple de intrare/ieșire.
+          </p>
+        </div>
+
+        <div className="mt-8 rounded-3xl border border-border bg-background/90 p-8 shadow-sm shadow-black/5">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground">
+            Tehnologii folosite
+          </h2>
+          <ul className="mt-4 space-y-2 list-disc pl-6 text-foreground/90">
+            <li>React 19 și TanStack Start pentru routing și renderare.</li>
+            <li>Tailwind CSS pentru stilizare.</li>
+            <li>Lucide-react pentru pictograme.</li>
+            <li>Vite ca instrument de build și development server.</li>
+            <li>TypeScript pentru securitatea tipurilor.</li>
+          </ul>
+        </div>
+
+        <div className="mt-8 rounded-3xl border border-border bg-background/90 p-8 shadow-sm shadow-black/5">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground">
+            Cum funcționează site-ul?
+          </h2>
+          <p className="mt-3 text-foreground/90">
+            Problemele sunt stocate în <code className="rounded bg-muted px-1.5 py-0.5 text-sm">src/data/problems.ts</code>
+            și sunt asociate automat cu fișierele de soluție <code className="rounded bg-muted px-1.5 py-0.5 text-sm">.cpp</code>
+            din folderul <code className="rounded bg-muted px-1.5 py-0.5 text-sm">rezolvari pbinfo</code>.
+            Fiecare problemă are o pagină detaliată cu  soluția problemei.
+          </p>
+        </div>
       </main>
       <Footer />
     </div>

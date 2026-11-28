@@ -4,7 +4,7 @@ import { Search } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ProblemCard } from "@/components/ProblemCard";
-import { getProblems, type Problem } from "@/data/problems";
+import { getProblems, type Problem, DIFFICULTY_META, type Difficulty } from "@/data/problems";
 
 export const Route = createFileRoute("/")({
   loader: (): { problems: Problem[] } => ({
@@ -42,6 +42,20 @@ function Home() {
     if (!q) return [];
     return problems.filter((p) => normalizeSearch(`${p.id} ${p.code}`).includes(q)).slice(0, 12);
   }, [problems, query]);
+
+  const popular = useMemo(
+    () => [...problems].sort((a, b) => b.likes - a.likes).slice(0, 8),
+    [problems],
+  );
+
+  const byDifficulty = useMemo(() => {
+    const order: Difficulty[] = ["usor", "mediu", "greu"];
+    return order.map((d) => ({
+      ...DIFFICULTY_META[d],
+      key: d,
+      problems: problems.filter((p) => p.difficulty === d).slice(0, 6),
+    }));
+  }, [problems]);
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -135,11 +149,10 @@ function Home() {
                   <ProblemCard key={problem.id} problem={problem} />
                 ))}
               </div>
-            </>
-          )}
+        </>
+      )}
         </main>
       )}
-
       <Footer />
     </div>
   );
