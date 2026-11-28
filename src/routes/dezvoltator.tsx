@@ -33,7 +33,7 @@ function DezvoltatorPage() {
 
         <div className="mt-10 flex flex-col items-center">
           <img
-            src="/eu.jpg"
+            src="/itsiamdev.png"
             alt="Dezvoltator"
             className="h-48 w-48 rounded-full border border-border object-cover"
           />
